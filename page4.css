@@ -1,0 +1,883 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+.top{
+    position: sticky ;
+    /* top: 0px; */
+    /* z-index: 100; */
+}
+.discounttop{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 8vh;
+    color: white;
+    /* text-align: center; */
+    background-color: black;
+}
+.top-right{
+    height:1vh;
+    display: flex;
+    flex-direction: row-reverse;
+    gap: 1vw;
+    font-size: 14px;
+    margin-right: 1vw;
+    background-color: white;
+}
+.navigation{
+    display: grid;
+    grid-template-columns: 1fr 2fr 0.5fr 1fr;
+    grid-template-rows: 8vh;
+    /* border: 2px solid red; */
+    padding-bottom: 2vh;
+    padding-left: 2vw;
+    background-color: white;
+}
+.dropdown1{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: flex-end;
+}
+.wrapper1{
+    display: flex;
+    padding: 1vh;
+    /* margin: 20px; */
+    background-color: rgba(232, 236, 239);
+}
+.right-nav{
+    display: flex;
+    margin-right: 1vw;
+    /* padding-right: 20px; */
+    align-items: flex-end;
+    justify-content: space-between;
+}
+#wishlist{
+    height:4vh;
+    width: 2vw;
+    background-color: white;
+}
+#cart{
+    height: 4vh;
+    width: 2vw;
+    background-color: white;
+}
+#profile{
+    height: 4vh;
+    width: 2vw;
+    background-color: white; 
+}
+#search1{
+    border-color: rgba(232, 236, 239);
+    background-color: rgba(232, 236, 239);
+    width: 10vw;
+}
+/* .eoss{
+    color: red;
+    font-weight: bold;
+} */
+#ancor{
+    text-decoration: none;
+    color: black;
+    text-align: center;
+}
+
+
+.layer15{
+    background: url("https://brand.assets.adidas.com/image/upload/f_auto,q_auto:best,fl_lossy/if_w_gt_1920,w_1920/cricket_top_banner_9cbd56f339.jpg");
+    background-size: cover;
+    height: 40vh;
+    width: 100vw;
+}
+
+
+.ftodtext2{
+    font-size: 14px;
+}
+.ftodtext1{
+    font-size: large;
+}
+#Ftod2{
+
+    width:22vw;
+    /* height:30vh; */
+}
+
+.layer16{
+    margin: 5vh 4vw;
+    width: 92vw;
+}
+.layer16a{
+    font-size: xx-large;
+}
+.layer16b{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    grid-template-rows: repeat(8,1fr);
+    row-gap: 3vh;
+    column-gap: 0.5vw;
+}
+.layer16b1{
+    display: flex;
+    justify-content: center;
+}
+.layer16b1:hover{
+    border: 2px solid rgba(0, 0, 0, 0.5);
+}
+
+
+
+.layer17{
+    margin:5vh 4vw;
+}
+.layer17a{
+    font-size: x-large;
+    font-weight: bold;
+}
+.layer17b{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    grid-template-rows: repeat(4,5vh);
+}
+.layer17b1{
+    font-size: 18px;
+}
+.layer17b1:hover{
+    text-decoration: underline;
+}
+
+
+
+
+
+
+.layer12a{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:10px;
+    margin: 10px;
+}
+.layer12{
+    background-color: rgba(65, 131, 102);
+}
+.layer12text{
+    color: white;
+    font-size: x-large;
+}
+.layer12text1{
+    color: rgba(65, 131, 102);
+}
+.layer13a{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
+    margin-left: 10vw;
+    color: white;
+    line-height: 2em;
+}
+.layer13{
+    background-color: black;
+}
+.layer13test{
+    color: black;
+}
+.line1{
+    background-color: rgba(58, 58, 60);
+    color: rgba(58, 58, 60);
+    height: 0.5vh;
+}
+.layer14top{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    gap: 10px;
+}
+.layer14{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background-color: black;
+    color: white;
+}
+.button5{
+    text-align: center;
+    width: 13vw;
+    font-size: 20px;
+    box-shadow: 3px 3px 5px white;
+    padding: 1vh 0.5vw;
+
+}
+
+.alti{
+    display: flex;
+    /* flex-direction: column; */
+    /* align-items: center; */
+    justify-content: center;
+}
+
+
+
+
+@media (max-width:767px){
+    *{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body{
+    width: fit-content;
+}
+/* .eoss{
+    color: red;
+    font-weight: bold;
+} */
+#ancor{
+    text-decoration: none;
+    color: black;
+    text-align: center;
+}
+ .top{
+    position: sticky ;
+    z-index: 100;
+}
+.discounttop{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 8vh;
+    color: white;
+    /* text-align: center; */
+    background-color: black;
+}
+.top-right{
+    height:1vh;
+    display: flex;
+    flex-direction: row-reverse;
+    gap: 1vw;
+    font-size: 14px;
+    margin-right: 1vw;
+}
+.navigation{
+    display: grid;
+    grid-template-columns: 0.8fr 2fr 0.3fr 0.9fr;
+    grid-template-rows: 8vh;
+    /* border: 2px solid red; */
+    padding-bottom: 2vh;
+    padding-left: 2vw;
+}
+.dropdown1{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: flex-end;
+    text-align: center;
+    font-size: 10px;
+    gap: 5px;
+}
+.wrapper1{
+    display: flex;
+    padding: 1vh;
+    /* margin: 20px; */
+    background-color: rgba(232, 236, 239);
+    visibility: hidden;
+    width: 1vw;
+}
+.right-nav{
+    display: flex;
+    margin-right: 1vw;
+    /* padding-right: 20px; */
+    align-items: flex-end;
+    justify-content: space-between;
+}
+#wishlist{
+    height:4vh;
+    width: 4vw;
+    background-color: white;
+}
+#cart{
+    height: 4vh;
+    width: 4vw;
+    background-color: white;
+}
+#profile{
+    height: 4vh;
+    width: 4vw;
+    background-color: white; 
+}
+#search1{
+    border-color: rgba(232, 236, 239);
+    background-color: rgba(232, 236, 239);
+    width: 1vw;
+    visibility: hidden;
+}
+
+.layer15{
+    background: url("https://brand.assets.adidas.com/image/upload/f_auto,q_auto:best,fl_lossy/if_w_gt_1920,w_1920/cricket_top_banner_9cbd56f339.jpg");
+    background-size: cover;
+    height: 20vh;
+    width: 175vw;
+}
+
+
+.ftodtext2{
+    font-size: 14px;
+}
+.ftodtext1{
+    font-size: 12px;
+}
+#Ftod2{
+
+    width:45vw;
+    /* height:30vh; */
+}
+
+.layer16{
+    margin: 5vh 3vw;
+    width: 169vw;
+}
+.layer16a{
+    padding-left: 5vw;
+    font-size: xx-large;
+}
+.layer16b{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    grid-template-rows: repeat(16,1fr);
+    row-gap: 3vh;
+    column-gap: 0.5vw;
+}
+.layer16b1{
+    display: flex;
+    justify-content: center;
+}
+.layer16b1:hover{
+    border: 2px solid rgba(0, 0, 0, 0.5);
+}
+
+
+
+.layer17{
+    margin:5vh 20vw;
+
+}
+.layer17a{
+    font-size: x-large;
+    font-weight: bold;
+}
+.layer17b{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    grid-template-rows: repeat(8,5vh);
+}
+.layer17b1{
+    font-size: 18px;
+}
+.layer17b1:hover{
+    text-decoration: underline;
+}
+
+
+
+
+
+
+.button5{
+    text-align: center;
+    width: 26vw;
+    font-size: 20px;
+    box-shadow: 3px 3px 5px white;
+    padding: 1vh 0.5vw;
+
+}
+.layer12a{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:10px;
+    margin: 10px;
+}
+.layer12{
+    background-color: rgba(65, 131, 102);
+}
+.layer12text1{
+    color: rgba(65, 131, 102);
+}
+.layer13a{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
+    margin-left: 18px;
+    gap:10px;
+    color: white;
+    line-height: 2em;
+}
+.layer13{
+    background-color: black;
+}
+.layer13test{
+    color: black;
+}
+.line1{
+    background-color: rgba(58, 58, 60);
+    color: rgba(58, 58, 60);
+    height: 0.5vh;
+}
+.layer14top{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    gap: 10px;
+}
+.layer14{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background-color: black;
+    color: white;
+}
+}
+
+
+
+@media (min-width:768px) and (max-width:959px){
+    *{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body{
+    width: fit-content;
+}
+/* .eoss{
+    color: red;
+    font-weight: bold;
+} */
+#ancor{
+    text-decoration: none;
+    color: black;
+    text-align: center;
+}
+ .top{
+    position: sticky ;
+    z-index: 100;
+}
+.discounttop{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 8vh;
+    color: white;
+    /* text-align: center; */
+    background-color: black;
+}
+.top-right{
+    height:1vh;
+    display: flex;
+    flex-direction: row-reverse;
+    gap: 1vw;
+    font-size: 14px;
+    margin-right: 1vw;
+}
+.navigation{
+    display: grid;
+    grid-template-columns: 0.8fr 2fr 0.3fr 0.9fr;
+    grid-template-rows: 8vh;
+    /* border: 2px solid red; */
+    padding-bottom: 2vh;
+    padding-left: 2vw;
+}
+.dropdown1{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: flex-end;
+    text-align: center;
+    font-size: 10px;
+    gap: 5px;
+}
+.wrapper1{
+    display: flex;
+    padding: 1vh;
+    /* margin: 20px; */
+    background-color: rgba(232, 236, 239);
+    visibility: hidden;
+    width: 1vw;
+}
+.right-nav{
+    display: flex;
+    margin-right: 1vw;
+    /* padding-right: 20px; */
+    align-items: flex-end;
+    justify-content: space-between;
+}
+#wishlist{
+    height:4vh;
+    width: 4vw;
+    background-color: white;
+}
+#cart{
+    height: 4vh;
+    width: 4vw;
+    background-color: white;
+}
+#profile{
+    height: 4vh;
+    width: 4vw;
+    background-color: white; 
+}
+#search1{
+    border-color: rgba(232, 236, 239);
+    background-color: rgba(232, 236, 239);
+    width: 1vw;
+    visibility: hidden;
+}
+
+.layer15{
+    background: url("https://brand.assets.adidas.com/image/upload/f_auto,q_auto:best,fl_lossy/if_w_gt_1920,w_1920/cricket_top_banner_9cbd56f339.jpg");
+    background-size: cover;
+    height: 35vh;
+    width: 115vw;
+}
+
+
+.ftodtext2{
+    font-size: 14px;
+}
+.ftodtext1{
+    font-size: 14px;
+}
+#Ftod2{
+
+    width:30vw;
+    /* height:30vh; */
+}
+
+.layer16{
+    margin: 5vh 4vw;
+    width: 107vw;
+}
+.layer16a{
+    padding-left: 5vw;
+    font-size: xx-large;
+}
+.layer16b{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-template-rows: repeat(11,1fr);
+    row-gap: 3vh;
+    column-gap: 0.5vw;
+}
+.layer16b1{
+    display: flex;
+    justify-content: center;
+}
+.layer16b1:hover{
+    border: 2px solid rgba(0, 0, 0, 0.5);
+}
+
+
+
+.layer17{
+    margin:5vh 4vw;
+}
+.layer17a{
+    font-size: x-large;
+    font-weight: bold;
+}
+.layer17b{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-template-rows: repeat(6,5vh);
+}
+.layer17b1{
+    font-size: 18px;
+}
+.layer17b1:hover{
+    text-decoration: underline;
+}
+
+
+
+
+
+
+.button5{
+    text-align: center;
+    width: 26vw;
+    font-size: 20px;
+    box-shadow: 3px 3px 5px white;
+    padding: 1vh 0.5vw;
+
+}
+.layer12a{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:10px;
+    margin: 10px;
+}
+.layer12{
+    background-color: rgba(65, 131, 102);
+}
+.layer12text1{
+    color: rgba(65, 131, 102);
+}
+.layer13a{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
+    margin-left: 18px;
+    gap:10px;
+    color: white;
+    line-height: 2em;
+}
+.layer13{
+    background-color: black;
+}
+.layer13test{
+    color: black;
+}
+.line1{
+    background-color: rgba(58, 58, 60);
+    color: rgba(58, 58, 60);
+    height: 0.5vh;
+}
+.layer14top{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    gap: 10px;
+}
+.layer14{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background-color: black;
+    color: white;
+}
+}
+
+
+
+
+@media (min-width:1441px){
+    *{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+.top{
+    position: sticky ;
+    /* top: 0px; */
+    /* z-index: 100; */
+}
+.discounttop{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 8vh;
+    color: white;
+    /* text-align: center; */
+    background-color: black;
+}
+.top-right{
+    height:1vh;
+    display: flex;
+    flex-direction: row-reverse;
+    gap: 1vw;
+    font-size: 14px;
+    margin-right: 1vw;
+    background-color: white;
+}
+.navigation{
+    display: grid;
+    grid-template-columns: 1fr 2fr 0.5fr 1fr;
+    grid-template-rows: 8vh;
+    /* border: 2px solid red; */
+    padding-bottom: 2vh;
+    padding-left: 2vw;
+    background-color: white;
+}
+.dropdown1{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: flex-end;
+}
+.wrapper1{
+    display: flex;
+    padding: 1vh;
+    /* margin: 20px; */
+    background-color: rgba(232, 236, 239);
+}
+.right-nav{
+    display: flex;
+    margin-right: 1vw;
+    /* padding-right: 20px; */
+    align-items: flex-end;
+    justify-content: space-between;
+}
+#wishlist{
+    height:4vh;
+    width: 2vw;
+    background-color: white;
+}
+#cart{
+    height: 4vh;
+    width: 2vw;
+    background-color: white;
+}
+#profile{
+    height: 4vh;
+    width: 2vw;
+    background-color: white; 
+}
+#search1{
+    border-color: rgba(232, 236, 239);
+    background-color: rgba(232, 236, 239);
+    width: 10vw;
+}
+/* .eoss{
+    color: red;
+    font-weight: bold;
+} */
+#ancor{
+    text-decoration: none;
+    color: black;
+    text-align: center;
+}
+
+
+.layer15{
+    background: url("https://brand.assets.adidas.com/image/upload/f_auto,q_auto:best,fl_lossy/if_w_gt_1920,w_1920/cricket_top_banner_9cbd56f339.jpg");
+    background-size: cover;
+    height: 55vh;
+    width: 100vw;
+}
+
+
+.ftodtext2{
+    font-size: 14px;
+}
+.ftodtext1{
+    font-size: large;
+}
+#Ftod2{
+
+    width:22vw;
+    /* height:30vh; */
+}
+
+.layer16{
+    margin: 5vh 4vw;
+    width: 92vw;
+}
+.layer16a{
+    font-size: xx-large;
+}
+.layer16b{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    grid-template-rows: repeat(8,1fr);
+    row-gap: 3vh;
+    column-gap: 0.5vw;
+}
+.layer16b1{
+    display: flex;
+    justify-content: center;
+}
+.layer16b1:hover{
+    border: 2px solid rgba(0, 0, 0, 0.5);
+}
+
+
+
+.layer17{
+    margin:5vh 4vw;
+}
+.layer17a{
+    font-size: x-large;
+    font-weight: bold;
+}
+.layer17b{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    grid-template-rows: repeat(4,5vh);
+}
+.layer17b1{
+    font-size: 18px;
+}
+.layer17b1:hover{
+    text-decoration: underline;
+}
+
+
+
+
+
+
+.layer12a{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:10px;
+    margin: 10px;
+}
+.layer12{
+    background-color: rgba(65, 131, 102);
+}
+.layer12text{
+    color: white;
+    font-size: x-large;
+}
+.layer12text1{
+    color: rgba(65, 131, 102);
+}
+.layer13a{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
+    margin-left: 10vw;
+    color: white;
+    line-height: 2em;
+}
+.layer13{
+    background-color: black;
+}
+.layer13test{
+    color: black;
+}
+.line1{
+    background-color: rgba(58, 58, 60);
+    color: rgba(58, 58, 60);
+    height: 0.5vh;
+}
+.layer14top{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    gap: 10px;
+}
+.layer14{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background-color: black;
+    color: white;
+}
+.button5{
+    text-align: center;
+    width: 13vw;
+    font-size: 20px;
+    box-shadow: 3px 3px 5px white;
+    padding: 1vh 0.5vw;
+
+}
+}

@@ -1,0 +1,1612 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+.top{
+    position: sticky ;
+    /* top: 0px; */
+    /* z-index: 100; */
+}
+.discounttop{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 8vh;
+    color: white;
+    /* text-align: center; */
+    background-color: black;
+}
+.top-right{
+    height:1vh;
+    display: flex;
+    flex-direction: row-reverse;
+    gap: 1vw;
+    font-size: 14px;
+    margin-right: 1vw;
+    background-color: white;
+}
+.navigation{
+    display: grid;
+    grid-template-columns: 1fr 2fr 0.5fr 1fr;
+    grid-template-rows: 8vh;
+    /* border: 2px solid red; */
+    padding-bottom: 2vh;
+    padding-left: 2vw;
+    background-color: white;
+}
+.dropdown1{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: flex-end;
+}
+.wrapper1{
+    display: flex;
+    padding: 1vh;
+    /* margin: 20px; */
+    background-color: rgba(232, 236, 239);
+}
+.right-nav{
+    display: flex;
+    margin-right: 1vw;
+    /* padding-right: 20px; */
+    align-items: flex-end;
+    justify-content: space-between;
+}
+#wishlist{
+    height:4vh;
+    width: 2vw;
+    background-color: white;
+}
+#cart{
+    height: 4vh;
+    width: 2vw;
+    background-color: white;
+}
+#profile{
+    height: 4vh;
+    width: 2vw;
+    background-color: white; 
+}
+#search1{
+    border-color: rgba(232, 236, 239);
+    background-color: rgba(232, 236, 239);
+    width: 10vw;
+}
+/* .eoss{
+    color: red;
+    font-weight: bold;
+} */
+.sorrymessage{
+    background-color: rgba(232, 236, 239);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height:6vh;
+}
+
+
+
+
+
+.layer2{
+    position: relative;
+    background: url("https://brand.assets.adidas.com/image/upload/f_auto,q_auto:best,fl_lossy/if_w_gt_1920,w_1920/EOSS_MH_1_d55f912ce0.jpg");
+    width: 100%;
+    /* background-size: cover; */
+    /* background-repeat: no-repeat; */
+}
+.endofyear{
+    display: grid;
+    grid-template-rows: 60vh 3vh 5vh;
+    align-items: self-end;
+    padding: 5vh;
+    /* border: 2px solid red; */
+    /* margin: 50px; */
+}
+.shop0{
+    display: flex;
+    gap: 30px;
+}
+.shop1{
+    display: flex;
+    padding: 0.2vh;
+    background-color: white;
+    align-items: center;
+    /* gap: 2px; */
+}
+.off30text{
+    width: 20vw;
+    height: 10vh;
+    color: white;
+    /* background-color: white; */
+    overflow-x: visible;
+}
+.arrow-right1{
+    height:2vw;
+}
+.text1{
+    font-size: 20px;
+}
+
+
+
+
+
+#Ftod{
+    height: 44vh;
+    width: 20vw;
+}
+.deals1{
+    display: flex;
+    gap:4px;
+    overflow-x:scroll;
+    scrollbar-width: none;
+    
+}
+.shopbestdeal{
+    margin: 2vh 5vw;
+    font-size: 50px;
+}
+.ftodtext1{
+    color: white;
+}
+#Ftod1{
+    opacity:0;
+    width:5vw;
+    height:44vh;
+}
+.ftodtext{
+    padding-top: 2vh;
+    font-size: 20px;
+    padding-left: 1vw;
+    text-decoration: underline;
+    color: black;
+}
+.layer4{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 22vh;
+    width:100%;
+    background: url("https://brand.assets.adidas.com/image/upload/f_auto,q_auto:best,fl_lossy/if_w_gt_1920,w_1920/2880x500_1_5ee3ac761b.jpg");
+    background-repeat: no-repeat;
+    background-size: 100%;
+    margin-top: 6vh;
+}
+.off70text{
+    color: white;
+    font-size: x-large;
+}
+.button3{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 11.5vw;
+    font-size: 20px;
+    box-shadow: 3px 3px 5px white;
+    padding: 1vh 0.5vw;
+}
+.text2{
+    text-decoration: underline;
+    font-weight: bold;
+}
+
+
+
+
+
+.layer5{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 5vh 2vw;
+    gap:5px;
+}
+
+
+
+
+
+.layer6{
+    position: relative;
+    background: url("https://brand.assets.adidas.com/image/upload/f_auto,q_auto:best,fl_lossy/if_w_gt_1920,w_1920/MH_final_2_e6d7f01d88.jpg");
+    background-size: cover;
+    width: 100%;
+}
+.button4{
+    text-align: center;
+    width: 13vw;
+    font-size: 20px;
+    box-shadow: 3px 3px 5px white;
+    padding: 1vh 0.5vw;
+
+}
+.endofyear1{
+    display: grid;
+    grid-template-rows: 60vh 3vh 5vh;
+    align-items: self-end;
+    padding: 5vh;
+    /* border: 2px solid red; */
+    /* margin: 50px; */
+}
+.text3{
+    width:12vw;
+}
+.text4{
+    width: 12vw;
+}
+#Ftod2{
+
+    width:20vw;
+    height:44vh;
+}
+.whatshot{
+    margin: 2vh 5vw;
+    font-size: 50px;
+}
+
+.anc{
+    text-decoration: none;
+    color: black;
+}
+
+
+
+.layer8text{
+    margin: 2vh 5vw;
+    font-size: 50px;
+}
+.layer8flex{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+.layer8flex1{
+    display: flex;
+    align-items: flex-end;
+    padding: 10px;
+    height: 30vh;
+    width: 22vw;
+}
+.ss1{
+    background: url("https://brand.assets.adidas.com/image/upload/f_auto,q_auto:best,fl_lossy/if_w_gt_400,w_400/running_4_3117da1b5c.jpg");
+}
+.ss2{
+    background: url("https://brand.assets.adidas.com/image/upload/f_auto,q_auto:best,fl_lossy/if_w_gt_400,w_400/football_8b8c9c4baf.jpg");
+}
+.ss3{
+    background: url("https://brand.assets.adidas.com/image/upload/f_auto,q_auto:best,fl_lossy/if_w_gt_400,w_400/originals_2_eb82c6e8a2.jpg");
+}
+.ss4{
+    background: url("https://brand.assets.adidas.com/image/upload/f_auto,q_auto:best,fl_lossy/if_w_gt_400,w_400/training_3_b833095059.jpg");
+}
+.whitebox{
+    padding: 5px;
+    background-color: white;
+}
+
+
+
+
+
+
+.layer9{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    margin-top: 10vh;
+    margin-bottom: 5vw;
+    margin-left: 5vw;
+}
+.layer10a{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: left;
+    margin-left: auto;
+    margin-right: auto;
+    width: 40vw;
+}
+.text5{
+    font-size: x-large;
+    color: white;
+}
+.text6{
+    color: white;
+}
+.layer10{
+    background-color: black;
+    position: relative;
+}
+.layer11{
+    background-color: black;
+    display: flex;
+    justify-content: center;
+}
+#adidaslogo{
+    margin-top: 5vh;
+    margin-bottom: 5vh;
+}
+.t1{
+    color: black;
+}
+.layer12a{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:10px;
+    margin: 10px;
+}
+.layer12{
+    background-color: rgba(65, 131, 102);
+}
+.layer12text1{
+    color: rgba(65, 131, 102);
+}
+.layer13a{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
+    margin-left: 10vw;
+    color: white;
+    line-height: 2em;
+}
+.layer13{
+    background-color: black;
+}
+.layer13test{
+    color: black;
+}
+.line1{
+    background-color: rgba(58, 58, 60);
+    color: rgba(58, 58, 60);
+    height: 0.5vh;
+}
+.layer14top{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    gap: 10px;
+}
+.layer14{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background-color: black;
+    color: white;
+}
+.button5{
+    text-align: center;
+    width: 13vw;
+    font-size: 20px;
+    box-shadow: 3px 3px 5px white;
+    padding: 1vh 0.5vw;
+
+}
+#ancor{
+    text-decoration: none;
+    color: black;
+    text-align: center;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width:767px){
+    *{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    padding-right: 0px;
+}
+
+
+    .top{
+    position: sticky ;
+    z-index: 100;
+}
+.discounttop{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 8vh;
+    color: white;
+    /* text-align: center; */
+    background-color: black;
+}
+.top-right{
+    height:1vh;
+    display: flex;
+    flex-direction: row-reverse;
+    gap: 1vw;
+    font-size: 14px;
+    margin-right: 1vw;
+}
+.navigation{
+    display: grid;
+    grid-template-columns: 0.8fr 2fr 0.3fr 0.9fr;
+    grid-template-rows: 8vh;
+    /* border: 2px solid red; */
+    padding-bottom: 2vh;
+    padding-left: 2vw;
+}
+.dropdown1{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: flex-end;
+    text-align: center;
+    font-size: 10px;
+    gap: 5px;
+}
+.wrapper1{
+    display: flex;
+    padding: 1vh;
+    /* margin: 20px; */
+    background-color: rgba(232, 236, 239);
+    visibility: hidden;
+    width: 1vw;
+}
+.right-nav{
+    display: flex;
+    margin-right: 1vw;
+    /* padding-right: 20px; */
+    align-items: flex-end;
+    justify-content: space-between;
+}
+#wishlist{
+    height:4vh;
+    width: 4vw;
+    background-color: white;
+}
+#cart{
+    height: 4vh;
+    width: 4vw;
+    background-color: white;
+}
+#profile{
+    height: 4vh;
+    width: 4vw;
+    background-color: white; 
+}
+#search1{
+    border-color: rgba(232, 236, 239);
+    background-color: rgba(232, 236, 239);
+    width: 1vw;
+    visibility: hidden;
+}
+.eoss{
+    color: red;
+    font-weight: bold;
+}
+.sorrymessage{
+    background-color: rgba(232, 236, 239);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height:6vh;
+    font-size: 15px;
+}
+
+
+.layer2{
+    position: relative;
+    background: url("https://brand.assets.adidas.com/image/upload/f_auto,q_auto:best,fl_lossy/if_w_gt_768,w_768/MH_750x1100_A_copy_a3bac8dd4b.jpg");
+    width: 100%;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.endofyear{
+    display: grid;
+    grid-template-rows: 50vh 7vh 6vh;
+    align-items: self-end;
+    padding: 3vh;
+    /* border: 2px solid red; */
+    /* margin: 50px; */
+}
+.shop0{
+    display: flex;
+    gap: 30px;
+}
+.shop1{
+    display: flex;
+    padding: 0.2vh;
+    background-color: white;
+    align-items: center;
+    /* gap: 2px; */
+}
+.off30text{
+    width: 20vw;
+    height: 10vh;
+    color: white;
+    /* background-color: white; */
+    overflow-x: visible;
+}
+.arrow-right1{
+    height:2vw;
+}
+.text1{
+    font-size: 20px;
+}
+
+
+
+
+
+#Ftod{
+    height: 56vh;
+    width: 60vw;
+}
+.deals1{
+    display: flex;
+    gap:5px;
+    overflow-x:scroll;
+    scrollbar-width: none;
+    
+}
+.shopbestdeal{
+    margin: 2vh 8vw;
+    font-size: 30px;
+}
+.ftodtext1{
+    color: white;
+}
+#Ftod1{
+    opacity:0;
+    width:8vw;
+    height:30vh;
+}
+.ftodtext{
+    padding-top: 2vh;
+    font-size: 20px;
+    padding-left: 1vw;
+    text-decoration: underline;
+}
+.layer4{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 20vh;
+    width:100%;
+    background: url("https://brand.assets.adidas.com/image/upload/f_auto,q_auto:best,fl_lossy/if_w_gt_768,w_768/1600x800_1_1_4c2cd210bc.jpg");
+    background-repeat: no-repeat;
+    background-size: 100%;
+    margin-top: 3vh;
+}
+.off70text{
+    color: white;
+    font-size: x-large;
+}
+.button3{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 20vw;
+    font-size: 20px;
+    box-shadow: 3px 3px 5px white;
+    padding: 1vh 0.5vw;
+}
+.text2{
+    text-decoration: underline;
+    font-weight: bold;
+}
+
+
+
+
+
+.layer5{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 5vh 6vw;
+    gap:5px;
+}
+#Bestseller1, #Undies{
+    height: 50vh;
+    width: 70vw;
+}
+.bestseller, .undis{
+    margin-left: 6vw;
+}
+
+
+
+
+
+.layer6{
+    position: relative;
+    background: url("https://brand.assets.adidas.com/image/upload/f_auto,q_auto:best,fl_lossy/if_w_gt_768,w_768/750x1100_100_09530a0c07.jpg");
+    /* background-size: cover; */
+    height: 95vh;
+    width: 100%;
+}
+.button4{
+    text-align: center;
+    width: 20vw;
+    font-size: 20px;
+    box-shadow: 3px 3px 5px white;
+    padding: 1vh 0.5vw;
+
+}
+.endofyear1{
+    display: grid;
+    grid-template-rows: 70vh 5vh 8vh;
+    align-items: self-end;
+    padding: 5vh;
+    /* border: 2px solid red; */
+    /* margin: 50px; */
+}
+.text3{
+    width:12vw;
+}
+.text4{
+    width: 12vw;
+}
+#Ftod2{
+
+    width:60vw;
+    height:56vh;
+}
+.whatshot{
+    margin: 2vh 8vw;
+    font-size: 30px;
+}
+
+
+
+
+.layer8text{
+    margin: 2vh 8vw;
+    font-size: 30px;
+}
+/* .layer8flex{
+    display: flex;
+    gap:5px;
+    overflow-x:scroll;
+    scrollbar-width: none;
+} */
+ .layer8flex{
+    display: grid;
+    grid-template-rows: 50px,50px;
+    grid-template-columns: 50px,50px;
+ }
+.layer8flex1{
+    display: flex;
+    align-items: flex-end;
+    padding: 10px;
+}
+.ss1{
+    background: url("https://brand.assets.adidas.com/image/upload/f_auto,q_auto:best,fl_lossy/if_w_gt_400,w_400/running_4_3117da1b5c.jpg");
+    height: 60vh;
+    width: 90vw;
+    background-size: cover;
+    /* border: 5px solid red; */
+}
+.ss2{
+    background: url("https://brand.assets.adidas.com/image/upload/f_auto,q_auto:best,fl_lossy/if_w_gt_400,w_400/football_8b8c9c4baf.jpg");
+    height: 60vh;
+    width: 90vw;
+    background-size: cover;
+}
+.ss3{
+    background: url("https://brand.assets.adidas.com/image/upload/f_auto,q_auto:best,fl_lossy/if_w_gt_400,w_400/originals_2_eb82c6e8a2.jpg");
+        height: 60vh;
+    width: 90vw;
+    background-size: cover;
+}
+.ss4{
+    background: url("https://brand.assets.adidas.com/image/upload/f_auto,q_auto:best,fl_lossy/if_w_gt_400,w_400/training_3_b833095059.jpg");
+    height: 60vh;
+    width: 90vw;
+    background-size: cover;
+}
+.whitebox{
+    padding: 5px;
+    background-color: white;
+}
+
+
+
+
+.layer9{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    margin-top: 10vh;
+    margin-bottom: 5vw;
+    margin-left: 5vw;
+}
+.layer10a{
+    display: flex;
+    /* flex-direction: column; */
+    /* justify-content: center; */
+    text-align: left;
+    margin-left: 3vw;
+    margin-right: 3vw;
+    width: 90vw;
+}
+.text5{
+    font-size: x-large;
+    color: white;
+}
+.text6{
+    color: white;
+}
+.layer10{
+    background-color: black;
+    position: relative;
+}
+.layer11{
+    background-color: black;
+    display: flex;
+    justify-content: center;
+}
+#adidaslogo{
+    margin-top: 5vh;
+    margin-bottom: 5vh;
+}
+.t1{
+    color: black;
+}
+
+.button5{
+    text-align: center;
+    width: 26vw;
+    font-size: 20px;
+    box-shadow: 3px 3px 5px white;
+    padding: 1vh 0.5vw;
+
+}
+.layer12a{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:10px;
+    margin: 10px;
+}
+.layer12{
+    background-color: rgba(65, 131, 102);
+}
+.layer12text1{
+    color: rgba(65, 131, 102);
+}
+.layer13a{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
+    margin-left: 18px;
+    gap:10px;
+    color: white;
+    line-height: 2em;
+}
+.layer13{
+    background-color: black;
+}
+.layer13test{
+    color: black;
+}
+.line1{
+    background-color: rgba(58, 58, 60);
+    color: rgba(58, 58, 60);
+    height: 0.5vh;
+}
+.layer14top{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    gap: 10px;
+}
+.layer14{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background-color: black;
+    color: white;
+}
+#ancor{
+    text-decoration: none;
+    color: black;
+    text-align: center;
+}
+}
+
+
+
+
+
+
+@media (min-width:768px) and (max-width:1440px){
+    .top{
+    position: sticky ;
+    z-index: 100;
+}
+.discounttop{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 8vh;
+    color: white;
+    /* text-align: center; */
+    background-color: black;
+}
+.top-right{
+    height:1vh;
+    display: flex;
+    flex-direction: row-reverse;
+    gap: 1vw;
+    font-size: 14px;
+    margin-right: 1vw;
+}
+.navigation{
+    display: grid;
+    grid-template-columns: 1fr 2.4fr 0.3fr 0.8fr;
+    grid-template-rows: 8vh;
+    /* border: 8px solid red; */
+    padding-bottom: 2vh;
+    padding-left: 2vw;
+}
+.dropdown1{
+    /* border: 2px solid blue; */
+    display: flex;
+    justify-content: space-evenly;
+    align-items: flex-end;
+}
+.wrapper1{
+    display: flex;
+    padding: 1vh;
+    /* margin: 20px; */
+    background-color: rgba(232, 236, 239);
+}
+.right-nav{
+    display: flex;
+    margin-right: 1vw;
+    /* padding-right: 20px; */
+    align-items: flex-end;
+    justify-content: space-between;
+}
+#wishlist{
+    height:4vh;
+    width: 2vw;
+    background-color: white;
+}
+#cart{
+    height: 4vh;
+    width: 2vw;
+    background-color: white;
+}
+#profile{
+    height: 4vh;
+    width: 2vw;
+    background-color: white; 
+}
+#search1{
+    border-color: rgba(232, 236, 239);
+    background-color: rgba(232, 236, 239);
+    width: 10vw;
+}
+.eoss{
+    color: red;
+    font-weight: bold;
+}
+.sorrymessage{
+    background-color: rgba(232, 236, 239);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height:6vh;
+}
+
+
+
+
+
+.layer2{
+    position: relative;
+    background: url("https://brand.assets.adidas.com/image/upload/f_auto,q_auto:best,fl_lossy/if_w_gt_1920,w_1920/EOSS_MH_1_d55f912ce0.jpg");
+    width: 100%;
+    background-size: cover;
+    /* background-repeat: no-repeat; */
+}
+.endofyear{
+    display: grid;
+    grid-template-rows: 60vh 3vh 5vh;
+    align-items: self-end;
+    padding: 5vh;
+    /* border: 2px solid red; */
+    /* margin: 50px; */
+}
+.shop0{
+    display: flex;
+    gap: 30px;
+}
+.shop1{
+    display: flex;
+    padding: 0.2vh;
+    background-color: white;
+    align-items: center;
+    /* gap: 2px; */
+}
+.off30text{
+    width: 20vw;
+    height: 10vh;
+    color: white;
+    /* background-color: white; */
+    overflow-x: visible;
+}
+.arrow-right1{
+    height:2vw;
+}
+.text1{
+    font-size: 20px;
+}
+
+
+
+
+
+#Ftod{
+    height: 44vh;
+    width: 20vw;
+}
+.deals1{
+    display: flex;
+    gap:4px;
+    overflow-x:scroll;
+    scrollbar-width: none;
+    
+}
+.shopbestdeal{
+    margin: 2vh 5vw;
+    font-size: 50px;
+}
+.ftodtext1{
+    color: white;
+}
+#Ftod1{
+    opacity:0;
+    width:5vw;
+    height:44vh;
+}
+.ftodtext{
+    padding-top: 2vh;
+    font-size: 20px;
+    padding-left: 1vw;
+    text-decoration: underline;
+}
+.layer4{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 22vh;
+    width:100%;
+    background: url("https://brand.assets.adidas.com/image/upload/f_auto,q_auto:best,fl_lossy/if_w_gt_1920,w_1920/2880x500_1_5ee3ac761b.jpg");
+    background-repeat: no-repeat;
+    background-size: 100%;
+    margin-top: 6vh;
+}
+.off70text{
+    color: white;
+    font-size: x-large;
+}
+.button3{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 11.5vw;
+    font-size: 20px;
+    box-shadow: 3px 3px 5px white;
+    padding: 1vh 0.5vw;
+}
+.text2{
+    text-decoration: underline;
+    font-weight: bold;
+}
+
+
+
+
+
+.layer5{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 5vh 2vw;
+    gap:5px;
+}
+#Bestseller1, #Undies{
+    height: 50vh;
+    width: 30vw;
+}
+.bestseller, .undis{
+    margin-left: 6vw;
+}
+
+
+
+
+
+.layer6{
+    position: relative;
+    background: url("https://brand.assets.adidas.com/image/upload/f_auto,q_auto:best,fl_lossy/if_w_gt_1920,w_1920/MH_final_2_e6d7f01d88.jpg");
+    background-size: cover;
+    width: 100%;
+}
+.button4{
+    text-align: center;
+    width: 13vw;
+    font-size: 20px;
+    box-shadow: 3px 3px 5px white;
+    padding: 1vh 0.5vw;
+
+}
+.endofyear1{
+    display: grid;
+    grid-template-rows: 60vh 3vh 5vh;
+    align-items: self-end;
+    padding: 5vh;
+    /* border: 2px solid red; */
+    /* margin: 50px; */
+}
+.text3{
+    width:12vw;
+}
+.text4{
+    width: 12vw;
+}
+#Ftod2{
+
+    width:20vw;
+    height:44vh;
+}
+.whatshot{
+    margin: 2vh 5vw;
+    font-size: 50px;
+}
+
+
+
+
+.layer8text{
+    margin: 2vh 5vw;
+    font-size: 50px;
+}
+.layer8flex{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+.layer8flex1{
+    display: flex;
+    align-items: flex-end;
+    padding: 10px;
+    height: 30vh;
+    width: 22vw;
+}
+.ss1{
+    background: url("https://brand.assets.adidas.com/image/upload/f_auto,q_auto:best,fl_lossy/if_w_gt_400,w_400/running_4_3117da1b5c.jpg");
+}
+.ss2{
+    background: url("https://brand.assets.adidas.com/image/upload/f_auto,q_auto:best,fl_lossy/if_w_gt_400,w_400/football_8b8c9c4baf.jpg");
+}
+.ss3{
+    background: url("https://brand.assets.adidas.com/image/upload/f_auto,q_auto:best,fl_lossy/if_w_gt_400,w_400/originals_2_eb82c6e8a2.jpg");
+}
+.ss4{
+    background: url("https://brand.assets.adidas.com/image/upload/f_auto,q_auto:best,fl_lossy/if_w_gt_400,w_400/training_3_b833095059.jpg");
+}
+.whitebox{
+    padding: 5px;
+    background-color: white;
+}
+
+
+
+
+.layer9{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    margin-top: 10vh;
+    margin-bottom: 5vw;
+    margin-left: 5vw;
+}
+.layer10a{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: left;
+    margin-left: auto;
+    margin-right: auto;
+    width: 40vw;
+}
+.text5{
+    font-size: x-large;
+    color: white;
+}
+.text6{
+    color: white;
+}
+.layer10{
+    background-color: black;
+    position: relative;
+}
+.layer11{
+    background-color: black;
+    display: flex;
+    justify-content: center;
+}
+#adidaslogo{
+    margin-top: 5vh;
+    margin-bottom: 5vh;
+}
+.t1{
+    color: black;
+}
+.layer12a{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:10px;
+    margin: 10px;
+}
+.layer12{
+    background-color: rgba(65, 131, 102);
+}
+.layer12text1{
+    color: rgba(65, 131, 102);
+}
+.layer13a{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
+    margin-left: 10vw;
+    color: white;
+    line-height: 2em;
+}
+.layer13{
+    background-color: black;
+}
+.layer13test{
+    color: black;
+}
+.line1{
+    background-color: rgba(58, 58, 60);
+    color: rgba(58, 58, 60);
+    height: 0.5vh;
+}
+.layer14top{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    gap: 10px;
+}
+.layer14{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background-color: black;
+    color: white;
+}
+.button5{
+    text-align: center;
+    width: 13vw;
+    font-size: 20px;
+    box-shadow: 3px 3px 5px white;
+    padding: 1vh 0.5vw;
+
+}
+#ancor{
+    text-decoration: none;
+    color: black;
+    text-align: center;
+}
+}
+
+
+
+
+
+
+@media (min-width:1441px){
+    .top{
+    position: sticky ;
+    z-index: 100;
+}
+.discounttop{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 8vh;
+    color: white;
+    /* text-align: center; */
+    background-color: black;
+}
+.top-right{
+    height:1vh;
+    display: flex;
+    flex-direction: row-reverse;
+    gap: 1vw;
+    font-size: 14px;
+    margin-right: 1vw;
+}
+.navigation{
+    display: grid;
+    grid-template-columns: 1fr 3fr 0.5fr 1fr;
+    grid-template-rows: 8vh;
+    /* border: 8px solid red; */
+    padding-bottom: 2vh;
+    padding-left: 2vw;
+}
+.dropdown1{
+    /* border: 2px solid blue; */
+    display: flex;
+    justify-content: space-evenly;
+    align-items: flex-end;
+}
+.wrapper1{
+    display: flex;
+    padding: 1vh;
+    /* margin: 20px; */
+    background-color: rgba(232, 236, 239);
+}
+.right-nav{
+    display: flex;
+    margin-right: 1vw;
+    /* padding-right: 20px; */
+    align-items: flex-end;
+    justify-content: space-between;
+}
+#wishlist{
+    height:4vh;
+    width: 2vw;
+    background-color: white;
+}
+#cart{
+    height: 4vh;
+    width: 2vw;
+    background-color: white;
+}
+#profile{
+    height: 4vh;
+    width: 2vw;
+    background-color: white; 
+}
+#search1{
+    border-color: rgba(232, 236, 239);
+    background-color: rgba(232, 236, 239);
+    width: 10vw;
+}
+.eoss{
+    color: red;
+    font-weight: bold;
+}
+.sorrymessage{
+    background-color: rgba(232, 236, 239);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height:6vh;
+}
+
+
+
+
+
+.layer2{
+    position: relative;
+    background: url("https://brand.assets.adidas.com/image/upload/f_auto,q_auto:best,fl_lossy/if_w_gt_1920,w_1920/EOSS_MH_1_d55f912ce0.jpg");
+    width: 100%;
+    background-size: cover;
+    /* background-repeat: no-repeat; */
+}
+.endofyear{
+    display: grid;
+    grid-template-rows: 60vh 3vh 5vh;
+    align-items: self-end;
+    padding: 5vh;
+    /* border: 2px solid red; */
+    /* margin: 50px; */
+}
+.shop0{
+    display: flex;
+    gap: 30px;
+}
+.shop1{
+    display: flex;
+    padding: 0.2vh;
+    background-color: white;
+    align-items: center;
+    /* gap: 2px; */
+}
+.off30text{
+    width: 20vw;
+    height: 10vh;
+    color: white;
+    /* background-color: white; */
+    overflow-x: visible;
+}
+.arrow-right1{
+    height:2vw;
+}
+.text1{
+    font-size: 20px;
+}
+
+
+
+
+
+#Ftod{
+    height: 44vh;
+    width: 20vw;
+}
+.deals1{
+    display: flex;
+    gap:4px;
+    overflow-x:scroll;
+    scrollbar-width: none;
+    
+}
+.shopbestdeal{
+    margin: 2vh 5vw;
+    font-size: 50px;
+}
+.ftodtext1{
+    color: white;
+}
+#Ftod1{
+    opacity:0;
+    width:5vw;
+    height:44vh;
+}
+.ftodtext{
+    padding-top: 2vh;
+    font-size: 20px;
+    padding-left: 1vw;
+    text-decoration: underline;
+}
+.layer4{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 22vh;
+    width:100%;
+    background: url("https://brand.assets.adidas.com/image/upload/f_auto,q_auto:best,fl_lossy/if_w_gt_1920,w_1920/2880x500_1_5ee3ac761b.jpg");
+    background-repeat: no-repeat;
+    background-size: 100%;
+    margin-top: 6vh;
+}
+.off70text{
+    color: white;
+    font-size: x-large;
+}
+.button3{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 11.5vw;
+    font-size: 20px;
+    box-shadow: 3px 3px 5px white;
+    padding: 1vh 0.5vw;
+}
+.text2{
+    text-decoration: underline;
+    font-weight: bold;
+}
+
+
+
+
+
+.layer5{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 5vh 2vw;
+    gap:5px;
+}
+#Bestseller1, #Undies{
+    height: 50vh;
+    width: 40vw;
+}
+.bestseller, .undis{
+    margin-left: 6vw;
+}
+
+
+
+
+
+.layer6{
+    position: relative;
+    background: url("https://brand.assets.adidas.com/image/upload/f_auto,q_auto:best,fl_lossy/if_w_gt_1920,w_1920/MH_final_2_e6d7f01d88.jpg");
+    background-size: cover;
+    width: 100%;
+}
+.button4{
+    text-align: center;
+    width: 13vw;
+    font-size: 20px;
+    box-shadow: 3px 3px 5px white;
+    padding: 1vh 0.5vw;
+
+}
+.endofyear1{
+    display: grid;
+    grid-template-rows: 60vh 3vh 5vh;
+    align-items: self-end;
+    padding: 5vh;
+    /* border: 2px solid red; */
+    /* margin: 50px; */
+}
+.text3{
+    width:12vw;
+}
+.text4{
+    width: 12vw;
+}
+#Ftod2{
+
+    width:20vw;
+    height:44vh;
+}
+.whatshot{
+    margin: 2vh 5vw;
+    font-size: 50px;
+}
+
+
+
+
+.layer8text{
+    margin: 2vh 5vw;
+    font-size: 50px;
+}
+.layer8flex{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+.layer8flex1{
+    display: flex;
+    align-items: flex-end;
+    padding: 10px;
+    height: 30vh;
+    width: 22vw;
+}
+.ss1{
+    background: url("https://brand.assets.adidas.com/image/upload/f_auto,q_auto:best,fl_lossy/if_w_gt_400,w_400/running_4_3117da1b5c.jpg");
+}
+.ss2{
+    background: url("https://brand.assets.adidas.com/image/upload/f_auto,q_auto:best,fl_lossy/if_w_gt_400,w_400/football_8b8c9c4baf.jpg");
+}
+.ss3{
+    background: url("https://brand.assets.adidas.com/image/upload/f_auto,q_auto:best,fl_lossy/if_w_gt_400,w_400/originals_2_eb82c6e8a2.jpg");
+}
+.ss4{
+    background: url("https://brand.assets.adidas.com/image/upload/f_auto,q_auto:best,fl_lossy/if_w_gt_400,w_400/training_3_b833095059.jpg");
+}
+.whitebox{
+    padding: 5px;
+    background-color: white;
+}
+
+
+
+
+.layer9{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    margin-top: 10vh;
+    margin-bottom: 5vw;
+    margin-left: 5vw;
+}
+.layer10a{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: left;
+    margin-left: auto;
+    margin-right: auto;
+    width: 40vw;
+}
+.text5{
+    font-size: x-large;
+    color: white;
+}
+.text6{
+    color: white;
+}
+.layer10{
+    background-color: black;
+    position: relative;
+}
+.layer11{
+    background-color: black;
+    display: flex;
+    justify-content: center;
+}
+#adidaslogo{
+    margin-top: 5vh;
+    margin-bottom: 5vh;
+}
+.t1{
+    color: black;
+}
+.layer12a{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:10px;
+    margin: 10px;
+}
+.layer12{
+    background-color: rgba(65, 131, 102);
+}
+.layer12text1{
+    color: rgba(65, 131, 102);
+}
+.layer13a{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
+    margin-left: 10vw;
+    color: white;
+    line-height: 2em;
+}
+.layer13{
+    background-color: black;
+}
+.layer13test{
+    color: black;
+}
+.line1{
+    background-color: rgba(58, 58, 60);
+    color: rgba(58, 58, 60);
+    height: 0.5vh;
+}
+.layer14top{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    gap: 10px;
+}
+.layer14{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background-color: black;
+    color: white;
+}
+.button5{
+    text-align: center;
+    width: 13vw;
+    font-size: 20px;
+    box-shadow: 3px 3px 5px white;
+    padding: 1vh 0.5vw;
+
+}
+#ancor{
+    text-decoration: none;
+    color: black;
+    text-align: center;
+}
+}
